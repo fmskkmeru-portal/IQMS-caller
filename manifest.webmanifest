@@ -1,6 +1,6 @@
 {
-  "name": "iQMS Caller – Pakar Perubatan KK Meru",
-  "short_name": "iQMS Caller",
+  "name": "iQMS Caller – MCH KK Meru",
+  "short_name": "iQMS MCH",
   "description": "Sistem panggilan giliran Klinik Kesihatan Meru",
   "start_url": "./",
   "scope": "./",
@@ -26,5 +26,6 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "./?app=iqms-mch"
 }

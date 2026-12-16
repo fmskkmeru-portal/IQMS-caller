@@ -1,5 +1,5 @@
 // Service worker: simpan cangkerang aplikasi supaya dibuka pantas dan memaparkan mesej jika tiada internet
-const CACHE = 'iqms-caller-v2';
+const CACHE = 'iqms-caller-v3';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/splash-logo.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
